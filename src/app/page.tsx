@@ -1,10 +1,16 @@
-// 46:29
-
-
+import { AreaChare } from "@/components/AreaChare";
+import { BarChare } from "@/components/BarChare";
+import { ChartPieDonutText } from "@/components/ChartPieDonutText";
+// 1:13
 export default function Home() {
   return (
-    <div className="">
-      <h1>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere harum sint assumenda consequuntur accusantium nisi vel veritatis ipsam officiis dolore, est odio repellat tempora qui temporibus autem architecto, molestias at.</h1>
+    <div className="grid grid-cols-1  lg:grid-cols-2 xl:grid-cols-4 gap-4 [&>div]:bg-primary-foreground [&>div]:p-4 [&>div]:rounded-2xl">
+      <div className="xl:col-span-2"><BarChare /></div>
+      <div className="">Text </div>
+      <div className=""><ChartPieDonutText/> </div>
+      <div className="">Text </div>
+      <div className="xl:col-span-2"><AreaChare/> </div>
+      <div className="">Text </div>
     </div>
   );
 }

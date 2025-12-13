@@ -1,4 +1,4 @@
-import { LogOut, Settings, SquareMenu, User } from 'lucide-react'
+import { LogOut, Plus, Settings, SquareMenu, User } from 'lucide-react'
 import { Avatar, AvatarFallback, AvatarImage, } from '@/components/ui/avatar'
 import {
     DropdownMenu,
@@ -11,15 +11,18 @@ import {
 } from "@/components/ui/dropdown-menu"
 
 import Link from 'next/link'
-import { allImg } from '@/hook/type'
+import { allImg } from '@/hooks/type'
 import { ModeToggle } from './ModeToggle'
-import { SidebarTrigger } from './ui/sidebar'
+import {  SidebarTrigger } from './ui/sidebar'
+// import { Button } from './ui/button'
 
 export default function Navbar() {
+    // const {toggleSidebar}= useSidebar();
     return (
-        <nav className="border w-full flex p-3 items-center justify-between ">
+        <nav className=" w-full flex p-3 items-center justify-between ">
             {/* left side */}
             <SidebarTrigger />
+            {/* <Button variant='outline' onClick={toggleSidebar}> <Clipboard/> click me</Button> */}
             {/* right side */}
             <div className=" flex gap-3 items-center">
                 <Link href='/'>
@@ -27,7 +30,7 @@ export default function Navbar() {
                 </Link>
 
                 <ModeToggle />
-                <SquareMenu size={35} className='shadow border rounded cursor-pointer p-2' />
+                <SquareMenu size={35} className='shadow  rounded cursor-pointer p-2' />
                 <DropdownMenu>
                     <DropdownMenuTrigger asChild>
                         <Avatar className='cursor-pointer'>
