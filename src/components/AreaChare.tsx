@@ -19,6 +19,7 @@ import {
     ChartTooltipContent,
     type ChartConfig,
 } from "@/components/ui/chart"
+import { AreaProps } from "@/hooks/type"
 
 export const description = "An area chart with gradient fill"
 
@@ -42,9 +43,9 @@ const chartConfig = {
     },
 } satisfies ChartConfig
 
-export function AreaChare() {
+export function AreaChare({ isexist = false,YAxeas }: AreaProps) {
     return (
-        <Card>
+        <Card >
             <CardHeader>
                 <CardTitle>Total Visitors</CardTitle>
                 {/* <CardDescription>
@@ -69,35 +70,43 @@ export function AreaChare() {
                             tickMargin={8}
                             tickFormatter={(value) => value.slice(0, 3)}
                         />
+
+                        {YAxeas && <YAxis
+                            // dataKey="month"
+                            tickLine={false}
+                            axisLine={false}
+                            tickMargin={8}
+                        // tickFormatter={(value) => value.slice(0, 3)}
+                        />}
                         <ChartTooltip cursor={false} content={<ChartTooltipContent />} />
                         <ChartLegend content={<ChartLegendContent />} />
-
-                        <defs>
-                            <linearGradient id="fillDesktop" x1="0" y1="0" x2="0" y2="1">
-                                <stop
-                                    offset="5%"
-                                    stopColor="var(--color-desktop)"
-                                    stopOpacity={0.8}
-                                />
-                                <stop
-                                    offset="95%"
-                                    stopColor="var(--color-desktop)"
-                                    stopOpacity={0.1}
-                                />
-                            </linearGradient>
-                            <linearGradient id="fillMobile" x1="0" y1="0" x2="0" y2="1">
-                                <stop
-                                    offset="5%"
-                                    stopColor="var(--color-mobile)"
-                                    stopOpacity={0.8}
-                                />
-                                <stop
-                                    offset="95%"
-                                    stopColor="var(--color-mobile)"
-                                    stopOpacity={0.1}
-                                />
-                            </linearGradient>
-                        </defs>
+                        {isexist &&
+                            <defs>
+                                <linearGradient id="fillDesktop" x1="0" y1="0" x2="0" y2="1">
+                                    <stop
+                                        offset="5%"
+                                        stopColor="var(--color-desktop)"
+                                        stopOpacity={0.8}
+                                    />
+                                    <stop
+                                        offset="95%"
+                                        stopColor="var(--color-desktop)"
+                                        stopOpacity={0.1}
+                                    />
+                                </linearGradient>
+                                <linearGradient id="fillMobile" x1="0" y1="0" x2="0" y2="1">
+                                    <stop
+                                        offset="5%"
+                                        stopColor="var(--color-mobile)"
+                                        stopOpacity={0.8}
+                                    />
+                                    <stop
+                                        offset="95%"
+                                        stopColor="var(--color-mobile)"
+                                        stopOpacity={0.1}
+                                    />
+                                </linearGradient>
+                            </defs>}
                         <Area
                             dataKey="mobile"
                             type="natural"

@@ -1,4 +1,4 @@
-import { Calendar, ChevronDown, ChevronUp, DownloadCloudIcon, Home, Inbox, PlugIcon, Plus, ProjectorIcon, RectangleHorizontal, Search, Settings, User2 } from "lucide-react"
+import { Calendar, ChevronDown, ChevronUp,  Home, Inbox,  Plus, ProjectorIcon, RectangleHorizontal, Search, Settings, User2 } from "lucide-react"
 
 import {
     Sidebar,
@@ -20,8 +20,9 @@ import {
 import Link from "next/link"
 import { allImg } from "@/hooks/type"
 import Image from "next/image"
-import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@radix-ui/react-dropdown-menu"
+// import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@radix-ui/react-dropdown-menu"
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "./ui/collapsible"
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "./ui/dropdown-menu"
 
 // Menu items.
 const items = [
@@ -56,7 +57,7 @@ const items = [
 export function Sidbar() {
     return (
         <Sidebar collapsible="icon">
-            <SidebarHeader className="  shadow ">
+            <SidebarHeader className="shadow">
                 <SidebarMenu >
                     <SidebarMenuItem >
                         <SidebarMenuButton asChild className="py-5">

@@ -41,7 +41,8 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
-  --color-char-m :var(--color-char-m)
+  /* color */
+  --color-char-m: var(--char-m);
 }
 
 :root {
@@ -78,7 +79,7 @@
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
   /* my color */
-  --char-m: oklch(62.958% 0.20196 25.097);
+  --char-m: oklch(57.168% 0.20742 260.056);
 }
 
 .dark {
@@ -114,8 +115,7 @@
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
   /*  */
-  --char-m: oklch(65.128% 0.15699 22.405);
-
+  --char-m: oklch(45.507% 0.15598 267.118);
 }
 
 @layer base {
@@ -125,4 +125,21 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+.hi-scrool::-webkit-scrollbar {
+  display: none;
+}
+
+.corner {
+  border-radius: 20px;
+  corner-shape: squircle;
+}
+.progres::-webkit-progress-value{
+  background-color: var(--sidebar-primary);
+}
+.progres::-webkit-progress-bar{
+  background-color: var(--sidebar-border);
+  border-radius:20px;
+
 }
