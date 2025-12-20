@@ -19,7 +19,7 @@ import {  SidebarTrigger } from './ui/sidebar'
 export default function Navbar() {
     // const {toggleSidebar}= useSidebar();
     return (
-        <nav className=" w-full flex p-3 items-center justify-between ">
+        <nav className=" w-full flex p-3 items-center justify-between  sticky top-0 bg-background z-10">
             {/* left side */}
             <SidebarTrigger />
             {/* <Button variant='outline' onClick={toggleSidebar}> <Clipboard/> click me</Button> */}

@@ -6,13 +6,20 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { allImg } from "@/hooks/type";
 import { BadgeCheck, Citrus, Code2, LucideVote } from "lucide-react";
+import {
+    Sheet,
+    SheetTrigger,
+} from "@/components/ui/sheet"
+import { Input } from "@/components/ui/input";
+import { SheetDemoMohContent } from "@/components/SheetMoh";
+
 
 export default function UserpageDetails() {
     return (
         <section>
             <BreadcrumbWithCustomSeparator />
-            <main className=" mt-4 flex flex-col md:flex-row gap-8">
-                <article className="space-y-5 [&>div]:w-full [&>div]:bg-sidebar [&>div]:py-4 [&>div]:px-4 [&>div]:rounded-lg corner w-full md:w-1/3">
+            <main className=" mt-4 flex flex-col lg:flex-row gap-8">
+                <article className="space-y-5 [&>div]:w-full [&>div]:bg-sidebar [&>div]:py-4 [&>div]:px-4 [&>div]:rounded-lg corner w-full lg:w-1/3">
 
                     <div className="  text-sidebar-foreground">
                         <h1 className="font-medium text-lg">User Badges</h1>
@@ -27,11 +34,19 @@ export default function UserpageDetails() {
                     <div className="p-3">
                         <div className=" flex justify-between mb-3">
                             <h1>User Info</h1>
-                            <Button >Edit User</Button>
+
+                            <Sheet >
+                                <SheetTrigger asChild>
+                                    {/* <Button variant="outline">Open</Button> */}
+                                    <Button variant="outline">Edit User</Button>
+                                </SheetTrigger>
+                                <SheetDemoMohContent/>
+                            </Sheet>
+
                         </div>
                         <div className="">
                             <h1 className="text-muted-foreground">User Progres</h1>
-                            <progress value={70} max={100} className=" w-full mt-4 progres"/>
+                            <progress value={70} max={100} className=" w-full mt-4 progres" />
                         </div>
                         <form className="space-y-5 mt-4 ">
                             <h1 className="font-bold [&>span]:font-normal ">Username: <span className="text-muted-foreground">Mohammed Kamal</span></h1>
@@ -45,7 +60,7 @@ export default function UserpageDetails() {
                         <CardsList title="part1" />
                     </div>
                 </article>
-                <article className="space-y-5 [&>div]:w-full [&>div]:bg-sidebar [&>div]:py-4 [&>div]:px-4 [&>div]:rounded w-full md:w-2/3">
+                <article className="space-y-5 [&>div]:w-full [&>div]:bg-sidebar [&>div]:py-4 [&>div]:px-4 [&>div]:rounded w-full lg:w-2/3">
                     <div className="">
                         <div className="flex items-center gap-3 mb-3">
                             <Avatar className='cursor-pointer'>
@@ -57,7 +72,7 @@ export default function UserpageDetails() {
                         <p className="text-muted-foreground ">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Modi vitae officia qui consequuntur placeat excepturi quas porro nihil voluptates expedita, ducimus incidunt maxime, architecto eveniet dicta recusandae ut ea aut.</p>
                     </div>
                     <div className="">
-                        <AreaChare isexist={false} YAxeas={true} />
+                        <AreaChare isexist={false} YAxeas={true}  />
                     </div>
                 </article>
             </main>

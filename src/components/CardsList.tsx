@@ -12,7 +12,7 @@ export default function CardsList({ title }: { title: string }) {
     const list = title === 'part1' ? part1 : part2
     return (
         <section>
-            <Card className="border-none gap-3 py-0">
+            <Card className="border-none gap-3 py-0 ">
                 <CardHeader className="px-2 ">{title}</CardHeader>
                 {list.map(item => (
                     <CardContent key={item.id} className="flex border p-1 rounded-xl shadow-sm">

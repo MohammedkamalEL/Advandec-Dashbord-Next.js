@@ -45,16 +45,17 @@ const chartConfig = {
 
 export function AreaChare({ isexist = false,YAxeas }: AreaProps) {
     return (
-        <Card >
+        <Card className="">
             <CardHeader>
                 <CardTitle>Total Visitors</CardTitle>
                 {/* <CardDescription>
           Showing total visitors for the last 6 months
         </CardDescription> */}
             </CardHeader>
-            <CardContent>
-                <ChartContainer config={chartConfig}>
+            <CardContent >
+                <ChartContainer config={chartConfig} >
                     <AreaChart
+                    
                         accessibilityLayer
                         data={chartData}
                         margin={{
